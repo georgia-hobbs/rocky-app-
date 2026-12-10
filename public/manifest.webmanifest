@@ -1,0 +1,16 @@
+{
+  "name": "Rocky",
+  "short_name": "Rocky",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7f5ee",
+  "theme_color": "#e4ebdf",
+  "icons": [
+    {
+      "src": "/paw.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
