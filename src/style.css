@@ -17,3 +17,14 @@ input[hidden]{display:none;}
 .summary{grid-template-columns:repeat(2,minmax(0,1fr));}
 button,code{max-width:100%;overflow-wrap:anywhere;}
 #shortcut-result,section:has(#shortcut-key) p{min-width:0;max-width:100%;overflow-wrap:anywhere;word-break:break-all;}
+
+/* Activity editor: consistent field layout without changing picker behaviour. */
+#editor h2{margin:0 0 20px;outline:none;}
+#editor form>label{margin-bottom:14px;}
+#editor form>label>input,#editor form>label>select,#editor form>label>textarea{margin:6px 0 0;}
+#editor form>label>button.secondary{display:block;width:100%;margin:6px 0 0;padding:12px;border:1px solid #b9c8b8;border-radius:10px;background:#fff;color:#293e32;text-align:left;font-weight:400;}
+#editor form>label>button.secondary:focus-visible{outline:2px solid #68836c;outline-offset:2px;}
+#editor form>label>button[hidden]{display:none;}
+#editor .row{gap:10px;margin-top:18px;}
+#editor .row>button{flex:1;}
+#editor #formerror:empty{display:none;}
