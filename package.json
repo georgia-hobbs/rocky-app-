@@ -5,11 +5,14 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "node scripts/icons.mjs && vite build",
     "preview": "vite preview"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.49.0",
     "vite": "^6.1.0"
+  },
+  "devDependencies": {
+    "sharp": "^0.33.5"
   }
 }
