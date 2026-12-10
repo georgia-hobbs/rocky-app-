@@ -3,3 +3,17 @@ nav{gap:5px}nav button{flex:1;max-width:120px;min-width:0;padding:10px 5px;font-
 
 /* Keep shortcut credentials within the mobile viewport. */
 #shortcut-result, section:has(#shortcut-key) p, section:has(#shortcut-key) code{overflow-wrap:anywhere;word-break:break-word;white-space:normal;max-width:100%;}
+
+/* Prevent intrinsic widths from stretching the iOS layout. */
+html,body{width:100%;max-width:100%;overflow-x:hidden;-webkit-text-size-adjust:100%;}
+#app{width:100%;min-width:0;max-width:100%;overflow-wrap:anywhere;}
+main{width:100%;max-width:min(640px,100%);min-width:0;}
+section,article,form,label{min-width:0;max-width:100%;}
+input,select,textarea{display:block;min-width:0;max-width:100%;}
+input[type="date"],input[type="datetime-local"]{width:100%;min-width:0;max-width:100%;-webkit-appearance:none;appearance:none;}
+input::-webkit-date-and-time-value{min-width:0;text-align:left;}
+input[hidden]{display:none;}
+.grid{grid-template-columns:repeat(3,minmax(0,1fr));}
+.summary{grid-template-columns:repeat(2,minmax(0,1fr));}
+button,code{max-width:100%;overflow-wrap:anywhere;}
+#shortcut-result,section:has(#shortcut-key) p{min-width:0;max-width:100%;overflow-wrap:anywhere;word-break:break-all;}
